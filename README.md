@@ -45,7 +45,7 @@ Used Power BI’s Analytics pane to forecast daily sales for the next 7 days bas
 
 How to Use
 
-1. Open RegionalSalesDashboard.pbix in Power BI Desktop  
+1. Open Sales-01.pbix in Power BI Desktop  
 2. Explore the visuals 
 3. Modify or extend the dashboard as needed
 
